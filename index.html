@@ -1,55 +1,52 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SaloTechs Portfolio</title>
+    <title>SaloTechs Portfolio | Ozioma Salome</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
 
     <!-- ================= NAVIGATION ================= -->
-
     <header class="sec1">
+        <a href="#home" class="logo">SaloTechs<span class="lime">dev/&gt;</span></a>
 
-    <h1>SaloTechs<span style="color: #c7f814;">dev/></span> </h1>
-    <div class="a-tag">
-        <a href="">HOME</a>
-        <a href="">ABOUT</a>
-        <a href="">SKILLS</a>
-        <a href="">SERVICES</a>
-        <a href="">PROJECTS</a>
-        <a href="">EXPERIENCE</a>
-        <a href="">CONTACT</a>
-    </div>
-    
-    
+        <nav class="a-tag" id="navMenu">
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#skills">SKILLS</a>
+            <a href="#services">SERVICES</a>
+            <a href="#projects">PROJECTS</a>
+            <a href="#experience">EXPERIENCE</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
 
-    <button class="btn1"><b>Let's Talk</b></button>
-
-
+        <div class="nav-actions">
+            <a href="#contact" class="btn1">Let's Talk</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+        </div>
     </header>
 
     <!-- ================= HERO SECTION ================= -->
-
     <section class="sec2" id="home">
-
         <div class="div1">
-
-            <h1 class="htag1">HELLO, I'M OZIOMA SALOME</h1>
-
-            <h2 class="htag2">Junior Software Developer <br><span style="color: yellow;"></span></h2>
-
-            <h3>
-                Building <span style="color: rgb(214, 156, 171);">digital experiences</span> that make a difference.
+            <p class="htag1">HELLO, I'M OZIOMA SALOME</p>
+            <h1 class="htag2">Junior Software <br><span>Developer</span></h1>
+            <h3 class="tagline">
+                Building <span class="pink">digital experiences</span> that make a difference.
             </h3>
 
             <p class="summary">
-                
-                Motivated Junior Software Developer with hands-on experience
-                in web development, website design, and mobile application
-                development. Passionate about creating responsive,
-                user-friendly, and impactful digital solutions that solve
+                Motivated Junior Software Developer with hands-on experience in web development,
+                responsive website design, and mobile application development. I am passionate about
+                turning ideas into clean, user-friendly, and impactful digital solutions that solve
                 real-world problems.
             </p>
 
@@ -57,195 +54,464 @@
                 <span>HTML5</span>
                 <span>CSS3</span>
                 <span>JavaScript</span>
-                <span>GitHub</span>
+                <span>Git &amp; GitHub</span>
                 <span>Flutter</span>
+                <span>Dart</span>
                 <span>Responsive Design</span>
             </div>
 
             <div class="div2">
-
-                <button class="btn2">
-                    Explore My Work
-                </button>
-
-                <button class="btn3">
-                    Download CV
-                </button>
-
+                <a href="#projects" class="btn2">Explore My Work</a>
+                <a href="#contact" class="btn3">Contact Me</a>
             </div>
-
         </div>
 
-        <div class="img1">
-            <img src="portf2.jpeg" alt="">
+        <div class="img1 hero-img">
+            <img src="image/portf2.jpeg" alt="Ozioma Salome portrait">
         </div>
-
     </section>
 
-    <!-- ================= ABOUT ================= -->
-
+    <!-- ================= ABOUT ME ================= -->
     <section class="section" id="about">
-
         <h2>About Me</h2>
-
-        <p>
-            I am an aspiring Software Developer passionate about
-            building practical digital solutions. I specialize in
-            website development, mobile applications, and creating
-            intuitive user experiences. I enjoy transforming ideas
-            into functional, visually appealing products that provide
-            real value to users.
-        </p>
-
+        <div class="about-grid">
+            <div class="img1 about-img">
+                <img src="image/portf3.jpeg" alt="Ozioma Salome">
+            </div>
+            <div class="about-writeup">
+                <h3>Who I Am &amp; What Drives Me</h3>
+                <p>
+                    I am <strong>Ozioma Salome</strong>, an aspiring and dedicated Software Developer based in
+                    <strong>Enugu, Nigeria</strong>, building under the brand <strong>SaloTechs.dev</strong>.
+                    My journey into tech is driven by curiosity, consistency, and a genuine desire to create
+                    practical digital products that people enjoy using every day.
+                </p>
+                <p>
+                    Through intensive, project-based training at the <strong>Tech4Youth Programme</strong>, I have
+                    developed strong foundations in frontend web development (HTML5, CSS3, Flexbox, CSS Grid,
+                    and JavaScript), cross-platform mobile development with <strong>Flutter &amp; Dart</strong>,
+                    and collaborative workflows using <strong>Git and GitHub</strong>.
+                </p>
+                <p>
+                    Whether I am designing a multi-section travel website, crafting accessible registration
+                    forms, or practicing JavaScript algorithms, I focus on writing clean structure, responsive
+                    layouts, and thoughtful user experiences that deliver real value.
+                </p>
+            </div>
         </div>
-
-        <div class="img1">
-            <img src="portf3.jpeg" alt="">
-        </div>
-
-
     </section>
 
     <!-- ================= SKILLS ================= -->
-
     <section class="section" id="skills">
-
         <h2>Technical Skills</h2>
-
         <div class="card-container">
-
             <div class="card">
-                <h3>Frontend</h3>
-                <p>HTML, CSS, JavaScript, Bootstrap</p>
+                <h3>Frontend Development</h3>
+                <p>HTML5, CSS3, JavaScript (ES6+), Bootstrap, Flexbox, CSS Grid, and Responsive Web Design.</p>
             </div>
-
             <div class="card">
                 <h3>Mobile Development</h3>
-                <p>Flutter, Dart</p>
+                <p>Cross-platform mobile application design and development using Flutter and Dart.</p>
             </div>
-
             <div class="card">
-                <h3>Tools</h3>
-                <p>Git, GitHub, VS Code, Figma</p>
+                <h3>Tools &amp; Workflow</h3>
+                <p>Git, GitHub version control, VS Code, Chrome DevTools, and Figma UI prototyping.</p>
             </div>
-
             <div class="card">
                 <h3>Soft Skills</h3>
-                <p>Communication, Teamwork, Problem Solving</p>
+                <p>Clear Communication, Teamwork, Problem Solving, Adaptability, and Attention to Detail.</p>
             </div>
-
         </div>
-
     </section>
 
     <!-- ================= SERVICES ================= -->
-
     <section class="section" id="services">
-
         <h2>Services</h2>
-
         <div class="card-container">
-
             <div class="card">
                 <h3>Website Development</h3>
-                <p>Responsive and modern business websites.</p>
+                <p>Responsive, fast, and modern websites tailored for businesses, organizations, and personal brands.
+                </p>
             </div>
-
             <div class="card">
                 <h3>Mobile App Development</h3>
-                <p>Cross-platform applications using Flutter.</p>
+                <p>Clean, cross-platform Android and iOS applications built with Flutter and Dart.</p>
             </div>
-
             <div class="card">
-                <h3>UI/UX Design</h3>
-                <p>Simple and user-friendly digital experiences.</p>
+                <h3>UI / UX Design</h3>
+                <p>Simple, intuitive, and visually engaging user interfaces designed for seamless user journeys.</p>
             </div>
-
         </div>
-
     </section>
 
     <!-- ================= PROJECTS ================= -->
-
     <section class="section" id="projects">
-
-        <h2>Featured Projects</h2>
-
-        <div class="card-container">
-
-            <div class="card">
-                <h3>SaloTechs Portfolio Website</h3>
-
-                <p>
-                    Personal portfolio website showcasing my
-                    projects, skills and services.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Business Website Development</h3>
-
-                <p>
-                    Designed and developed responsive websites
-                    for businesses and entrepreneurs.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Task Management App</h3>
-
-                <p>
-                    Mobile application designed to improve
-                    productivity and task organization.
-                </p>
-            </div>
-
+        <h2>My Projects</h2>
+        <div class="projects-intro">
+            <p>
+                Every project in my portfolio tells the story of how I learn and build. From multi-section
+                travel and hospitality websites created during my 14-day coding sprint to structured
+                registration portals, church landing pages, responsive layout systems, and JavaScript logic
+                exercises, each build strengthened my ability to turn requirements into working software.
+            </p>
         </div>
 
+        <div class="projects-controls">
+            <div class="project-search-wrap">
+                <input type="search" id="projectSearch"
+                    placeholder="Search projects by name, ID, or tech (e.g. Forms, CSS Grid, Flutter)..."
+                    aria-label="Search projects">
+            </div>
+            <div class="project-filters" id="projectFilters">
+                <button type="button" class="filter-btn active" data-filter="all">All</button>
+                <button type="button" class="filter-btn" data-filter="web">Web App</button>
+                <button type="button" class="filter-btn" data-filter="forms">Forms</button>
+                <button type="button" class="filter-btn" data-filter="layout">Layout</button>
+                <button type="button" class="filter-btn" data-filter="js">JavaScript</button>
+                <button type="button" class="filter-btn" data-filter="mobile">Mobile</button>
+            </div>
+        </div>
+        <p id="projectCount" class="project-count">Showing 10 projects</p>
+
+        <div class="projects-grid">
+            <article class="project-card" data-category="web"
+                data-search="prj-01 travel hotel booking blog html5 css3 responsive">
+                <div class="project-banner">
+                    <img src="image/p-1 (14days proj.)2.jpg" alt="Travel and Hotel Booking Blog">
+                    <span class="project-tag">PRJ-01 &bull; Web App</span>
+                </div>
+                <div class="project-content">
+                    <h3>Travel &amp; Hotel Booking Blog</h3>
+                    <p>
+                        A full multi-section travel and hotel booking website built during my 14-day project
+                        sprint, featuring destination showcases, interactive gallery cards, and booking sections.
+                    </p>
+                    <div class="project-tech">
+                        <span>HTML5</span><span>CSS3</span><span>Responsive</span>
+                    </div>
+                    <div class="project-links-row">
+                        <a href="image/afford.hotel.html" target="_blank" class="project-link">Live Preview
+                            &rarr;</a>
+                        <a href="https://github.com/Salozy-coder001/Travel-Hotel-Booking" target="_blank"
+                            rel="noopener noreferrer" class="project-link repo-link">GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="forms"
+                data-search="prj-02 miss 042 registration payment portal html5 css3 forms">
+                <div class="project-banner">
+                    <img src="image/covers/miss042-cover.jpg" alt="Miss 042 Registration Portal">
+                    <span class="project-tag">PRJ-02 &bull; Forms &amp; Flow</span>
+                </div>
+                <div class="project-content">
+                    <h3>Miss 042 Registration &amp; Payment</h3>
+                    <p>
+                        An event registration and bank teller payment portal featuring structured date selectors,
+                        teller number inputs, and custom CSS styling for clear user input.
+                    </p>
+                    <div class="project-tech">
+                        <span>HTML5</span><span>CSS3</span><span>Forms</span>
+                    </div>
+                    <div class="project-links-row">
+                        <a href="image/payment.html" target="_blank" class="project-link">Live Preview &rarr;</a>
+                        <a href="https://github.com/Salozy-coder001/miss-042-portal" target="_blank"
+                            rel="noopener noreferrer" class="project-link repo-link">GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="web"
+                data-search="prj-03 gofan church website worship services youth connect giving html5 css3 js responsive">
+                <div class="project-banner">
+                    <img src="image/church/hero.jpg" alt="GOFAN Church Website">
+                    <span class="project-tag">PRJ-03 &bull; Web App</span>
+                </div>
+                <div class="project-content">
+                    <h3>GOFAN Church Website</h3>
+                    <p>
+                        A redesigned, responsive church website featuring weekly service schedules (Wednesday,
+                        Sunday, Counselling), Youth Connect, Giving &amp; Outreach, and custom church photography.
+                    </p>
+                    <div class="project-tech">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span>
+                    </div>
+                    <div class="project-links-row">
+                        <a href="image/classwork.html" target="_blank" class="project-link">Live Preview &rarr;</a>
+                        <a href="https://github.com/Salozy-coder001/gofan-church-website-" target="_blank"
+                            rel="noopener noreferrer" class="project-link repo-link">GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="forms"
+                data-search="prj-04 15 form ui collection challenge html5 css3 patterns">
+                <div class="project-banner">
+                    <img src="image/covers/forms-cover.jpg" alt="15-Form UI Collection">
+                    <span class="project-tag">PRJ-04 &bull; UI Challenge</span>
+                </div>
+                <div class="project-content">
+                    <h3>15-Form UI Collection</h3>
+                    <p>
+                        A comprehensive practice collection of 15 distinct HTML form layouts, exploring input
+                        types, labels, fieldsets, and clean CSS form styling.
+                    </p>
+                    <div class="project-tech">
+                        <span>HTML5</span><span>CSS3</span><span>UI Patterns</span>
+                    </div>
+                    <div class="project-links-row">
+                        <a href="image/form15.html" target="_blank" class="project-link">Live Preview &rarr;</a>
+                        <a href="https://github.com/Salozy-coder001/15-forms" target="_blank" rel="noopener noreferrer"
+                            class="project-link repo-link">GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="layout"
+                data-search="prj-05 2026 12 months calendar igbo market days eke orie afor nkwo holidays html5 css3 js">
+                <div class="project-banner">
+                    <img src="image/covers/calendar-cover.jpg" alt="2026 12-Month Igbo Market Calendar">
+                    <span class="project-tag">PRJ-05 &bull; Layout</span>
+                </div>
+                <div class="project-content">
+                    <h3>2026 12-Month Igbo Market Calendar</h3>
+                    <p>
+                        An interactive 12-month 2026 calendar tracking the 4-day Igbo market cycle (Eke, Orie,
+                        Afor, Nkwo), national holidays, cultural festivals, and market-day filtering.
+                    </p>
+                    <div class="project-tech">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Igbo Cycle</span>
+                    </div>
+                    <div class="project-links-row">
+                        <a href="image/calendar.html" target="_blank" class="project-link">Live Preview &rarr;</a>
+                        <a href="https://github.com/Salozy-coder001/october-2026-calendar" target="_blank"
+                            rel="noopener noreferrer" class="project-link repo-link">GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="layout"
+                data-search="prj-06 css grid flexbox showcase architecture html5">
+                <div class="project-banner">
+                    <img src="image/covers/grid-flex-cover.jpg" alt="CSS Grid and Flexbox Showcase">
+                    <span class="project-tag">PRJ-06 &bull; Architecture</span>
+                </div>
+                <div class="project-content">
+                    <h3>CSS Grid &amp; Flexbox Showcase</h3>
+                    <p>
+                        Layout architecture exercises mastering modern two-dimensional CSS Grid systems and
+                        flexible navigation headers.
+                    </p>
+                    <div class="project-tech">
+                        <span>CSS Grid</span><span>Flexbox</span><span>HTML5</span>
+                    </div>
+                    <div class="project-links-row">
+                        <a href="image/grid.html" target="_blank" class="project-link">Grid Demo &rarr;</a>
+                        <a href="image/flexcontainer.html" target="_blank" class="project-link">Flex Demo &rarr;</a>
+                        <a href="https://github.com/Salozy-coder001/css-grid-flexbox" target="_blank"
+                            rel="noopener noreferrer" class="project-link repo-link">GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="forms"
+                data-search="prj-07 order summary data tables html5 css">
+                <div class="project-banner">
+                    <img src="image/covers/order-cover.jpg" alt="Order Summary and Data Tables">
+                    <span class="project-tag">PRJ-07 &bull; Structure</span>
+                </div>
+                <div class="project-content">
+                    <h3>Order Summary &amp; Tables</h3>
+                    <p>
+                        Structured order summary page combining nested lists, typography hierarchy, and clean
+                        HTML data tables for clear information display.
+                    </p>
+                    <div class="project-tech">
+                        <span>HTML5</span><span>Tables</span><span>CSS</span>
+                    </div>
+                    <div class="project-links-row">
+                        <a href="image/order.html" target="_blank" class="project-link">Live Preview &rarr;</a>
+                        <a href="https://github.com/Salozy-coder001/order-summary-tables" target="_blank"
+                            rel="noopener noreferrer" class="project-link repo-link">GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="js"
+                data-search="prj-08 javascript string array labs es6 logic map filter reduce">
+                <div class="project-banner">
+                    <img src="image/covers/js-labs-cover.svg" alt="JavaScript String and Array Labs">
+                    <span class="project-tag">PRJ-08 &bull; JavaScript</span>
+                </div>
+                <div class="project-content">
+                    <h3>JavaScript String &amp; Array Labs</h3>
+                    <p>
+                        Hands-on JavaScript exercises covering string transformations (case, slice, replace,
+                        trim) and array processing using map, filter, and reduce.
+                    </p>
+                    <div class="project-tech">
+                        <span>JavaScript</span><span>ES6+</span><span>Logic</span>
+                    </div>
+                    <div class="project-links-row">
+                        <a href="image/Classwork1.js" target="_blank" class="project-link">Lab 1 &rarr;</a>
+                        <a href="image/Classwork2.js" target="_blank" class="project-link">Lab 2 &rarr;</a>
+                        <a href="https://github.com/Salozy-coder001/js-string-array-labs" target="_blank"
+                            rel="noopener noreferrer" class="project-link repo-link">GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="mobile"
+                data-search="prj-09 task management mobile app flutter dart">
+                <div class="project-banner">
+                    <img src="image/covers/flutter-task-cover.svg" alt="Task Management Mobile App">
+                    <span class="project-tag">PRJ-09 &bull; Mobile</span>
+                </div>
+                <div class="project-content">
+                    <h3>Task Management Mobile App</h3>
+                    <p>
+                        Cross-platform mobile productivity application concept designed with Flutter and Dart to
+                        help users organize daily tasks and stay productive.
+                    </p>
+                    <div class="project-tech">
+                        <span>Flutter</span><span>Dart</span><span>Mobile UI</span>
+                    </div>
+                    <div class="project-links-row">
+                        <span class="project-link muted-link">Flutter Concept</span>
+                        <a href="https://github.com/Salozy-coder001" target="_blank" rel="noopener noreferrer"
+                            class="project-link repo-link">GitHub Profile</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="web"
+                data-search="prj-10 2027 nigeria election countdown timer app javascript wat inec voter checklist">
+                <div class="project-banner">
+                    <img src="image/covers/election-timer-cover.svg" alt="2027 Nigeria Election Countdown Timer">
+                    <span class="project-tag">PRJ-10 &bull; Web App</span>
+                </div>
+                <div class="project-content">
+                    <h3>2027 Nigeria Election Timer</h3>
+                    <p>
+                        A live civic countdown app tracking the 2027 Nigerian Presidential (Jan 16) and
+                        Governorship (Feb 6) elections in WAT, complete with an interactive voter checklist.
+                    </p>
+                    <div class="project-tech">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Live Timer</span>
+                    </div>
+                    <div class="project-links-row">
+                        <a href="image/election-timer.html" target="_blank" class="project-link">Live Preview
+                            &rarr;</a>
+                        <a href="https://github.com/Salozy-coder001/Tech-for-youth/blob/main/image/election-timer.html"
+                            target="_blank" rel="noopener noreferrer" class="project-link repo-link">GitHub Source</a>
+                    </div>
+                </div>
+            </article>
+        </div>
     </section>
 
     <!-- ================= EXPERIENCE ================= -->
-
     <section class="section" id="experience">
-
-        <h2>Experience & Training</h2>
-
-        <div class="card">
-
-            <h3>Tech4Youth Programme</h3>
-
-            <p>
-                Completed intensive software development training
-                focused on web development, mobile applications,
-                GitHub collaboration, and project-based learning.
-            </p>
-
+        <h2>Experience &amp; Training</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Tech4Youth Programme</h3>
+                <p>
+                    Completed intensive software development training focused on web development, mobile
+                    applications with Flutter, GitHub collaboration, and project-based learning.
+                </p>
+            </div>
+            <div class="card">
+                <h3>SaloTechs.dev â€” Personal &amp; Client Builds</h3>
+                <p>
+                    Designed and built responsive landing pages, registration portals, travel interfaces,
+                    and portfolio experiences tailored to real-world needs.
+                </p>
+            </div>
         </div>
-
     </section>
 
     <!-- ================= CONTACT ================= -->
-
     <section class="section" id="contact">
-
         <h2>Let's Connect</h2>
-
-        <p>Email: oziomasalomeonyia88@gmail.com</p>
-        <p>GitHub: github.com/Salozy-coder001</p>
-        <p>LinkedIn: linkedin.com/in/oziomasalomeonyia</p>
-        <p>Location: Enugu, Nigeria</p
-
+        <p class="contact-intro">
+            I am open to junior developer roles, internships, and collaborative web or mobile projects.
+            Feel free to reach out!
+        </p>
+        <div class="card-container">
+            <div class="card">
+                <h3>Email</h3>
+                <p><a href="mailto:oziomasalomeonyia88@gmail.com">oziomasalomeonyia88@gmail.com</a></p>
+            </div>
+            <div class="card">
+                <h3>GitHub</h3>
+                <p><a href="https://github.com/Salozy-coder001" target="_blank"
+                        rel="noopener noreferrer">github.com/Salozy-coder001</a></p>
+            </div>
+            <div class="card">
+                <h3>LinkedIn</h3>
+                <p><a href="https://linkedin.com/in/oziomasalomeonyia" target="_blank"
+                        rel="noopener noreferrer">linkedin.com/in/oziomasalomeonyia</a></p>
+            </div>
+            <div class="card">
+                <h3>Location</h3>
+                <p>Enugu, Nigeria</p>
+            </div>
+        </div>
     </section>
 
     <!-- ================= FOOTER ================= -->
-
     <footer>
-
-        <p>
-            © 2026 SaloTechs.dev | Designed by Ozioma Salome
-        </p>
-
+        <p>&copy; 2026 SaloTechs.dev | Designed by Ozioma Salome</p>
     </footer>
 
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        menuToggle?.addEventListener('click', () => {
+            navMenu.classList.toggle('open');
+        });
+        navMenu?.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => navMenu.classList.remove('open'));
+        });
+
+        // Project Search & Category Filter
+        const searchInput = document.getElementById('projectSearch');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+        const projectCount = document.getElementById('projectCount');
+        let activeFilter = 'all';
+
+        function filterProjects() {
+            const q = (searchInput?.value || '').trim().toLowerCase();
+            let visible = 0;
+
+            projectCards.forEach(card => {
+                const cat = card.dataset.category || '';
+                const text = (card.dataset.search || '') + ' ' + card.textContent.toLowerCase();
+                const matchCat = activeFilter === 'all' || cat === activeFilter;
+                const matchQuery = !q || text.includes(q);
+                const show = matchCat && matchQuery;
+                card.style.display = show ? 'flex' : 'none';
+                if (show) visible++;
+            });
+
+            if (projectCount) {
+                projectCount.textContent = `Showing ${visible} of ${projectCards.length} projects`;
+            }
+        }
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                activeFilter = btn.dataset.filter;
+                filterProjects();
+            });
+        });
+
+        searchInput?.addEventListener('input', filterProjects);
+    </script>
 </body>
+
 </html>
